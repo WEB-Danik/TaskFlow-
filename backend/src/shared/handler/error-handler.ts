@@ -1,12 +1,30 @@
-import {Context} from "hono";
+import type { Context } from "hono";
+import { AppError } from "../errors/app-errors.js";
 
 export const errorHandler = (err: Error, c: Context) => {
     console.error("Unhandled application error:", err);
-    return c.json({
-        success: false,
-        error: {
-            message: "Internal Server Error",
-        }
-    },
-    500)
-}
+
+    if (err instanceof AppError) {
+        return c.json(
+            {
+                success: false,
+                error: {
+                    code: err.code,
+                    message: err.message,
+                },
+            },
+            err.statusCode,
+        );
+    }
+
+    return c.json(
+        {
+            success: false,
+            error: {
+                code: "INTERNAL_SERVER_ERROR",
+                message: "Internal Server Error",
+            },
+        },
+        500,
+    );
+};
