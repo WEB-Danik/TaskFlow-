@@ -1,10 +1,16 @@
 import { Hono } from "hono";
-import {registerController} from "../../controllers/auth.controller.js";
+import {
+    registerController,
+    loginController,
+    refreshController,
+    logoutController, meController
+} from "../../controllers/auth.controller.js";
+import authMiddleware from "./../../middleware/auth.middleware.js";
 
 export const authRouter = new Hono();
 
-authRouter.get("/me", );
+authRouter.get("/me", authMiddleware, meController);
 authRouter.post("/register", registerController);
-authRouter.get("/login",);
-authRouter.get("/refresh",);
-authRouter.get("/logout",);
+authRouter.post("/login", loginController);
+authRouter.post("/refresh",refreshController);
+authRouter.post("/logout", logoutController);

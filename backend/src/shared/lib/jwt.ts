@@ -9,11 +9,11 @@ if (!secret) {
 
 const secretKey = new TextEncoder().encode(secret);
 
-export const signToken = async (userId: string): Promise<string> => {
+export const signAccessToken = async (userId: string): Promise<string> => {
     return new SignJWT({ userId })
         .setProtectedHeader({ alg: "HS256" })
         .setIssuedAt()
-        .setExpirationTime("1d")
+        .setExpirationTime("15m")
         .sign(secretKey);
 };
 
