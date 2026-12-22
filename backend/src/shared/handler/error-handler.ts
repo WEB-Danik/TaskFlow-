@@ -1,5 +1,6 @@
 import type { Context } from "hono";
 import { AppError } from "../errors/app-errors.js";
+import {ZodError} from "zod";
 
 export const errorHandler = (err: Error, c: Context) => {
     console.error("Unhandled application error:", err);
@@ -14,6 +15,19 @@ export const errorHandler = (err: Error, c: Context) => {
                 },
             },
             err.statusCode,
+        );
+    }
+
+    if (err instanceof ZodError) {
+        return c.json(
+            {
+                success: false,
+                error: {
+                    code: "VALIDATION_ERROR",
+                    message: "Invalid request data",
+                },
+            },
+            400,
         );
     }
 

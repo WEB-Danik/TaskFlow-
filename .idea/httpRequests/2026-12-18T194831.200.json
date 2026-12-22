@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "data": {
+    "user": {
+      "id": "4de5416c-8dca-4b45-bc4e-403b5d84a40e",
+      "name": "Sanya",
+      "email": "sanya.test@example.com"
+    }
+  }
+}

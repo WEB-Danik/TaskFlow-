@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "data": {
+    "user": {
+      "user": {
+        "id": "4de5416c-8dca-4b45-bc4e-403b5d84a40e",
+        "name": "Sanya",
+        "email": "sanya.test@example.com"
+      },
+      "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOiI0ZGU1NDE2Yy04ZGNhLTRiNDUtYmM0ZS00MDNiNWQ4NGE0MGUiLCJpYXQiOjE3OTc2MTkyMTIsImV4cCI6MTc5NzYyMDExMn0.pGf9UGu2D8nwElMOW838cuv31Sfw-Rc73U0NpEV67hs",
+      "refreshToken": "e09ba5c1d9118af8edc823e96e05c940e09d7ae4c3249edc28d8dc8518d6dec85da569b3aeec58a915deb9e032b5a3473690c62dcac4f2a2c257de050a0bd86d"
+    }
+  }
+}

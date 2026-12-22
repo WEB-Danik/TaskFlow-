@@ -7,6 +7,7 @@ import {notFoundHandler} from "./shared/handler/not-found.js";
 import corsMiddleware from "./middleware/cors.middleware.js";
 import bodyLimitMiddleware from "./middleware/body-limit.middleware.js";
 import rateLimitMiddleware from "./middleware/rate-limit.middleware.js";
+import {userRoutes} from "./routes/user/user.routes.js";
 
 const app = new Hono();
 
@@ -17,6 +18,7 @@ app.use('/api/*', bodyLimitMiddleware);
 app.use('/api/*', rateLimitMiddleware);
 
 app.route('/api/auth', authRouter);
+app.route('/api/users', userRoutes);
 
 app.onError(errorHandler);
 app.notFound(notFoundHandler);

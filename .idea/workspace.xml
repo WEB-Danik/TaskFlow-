@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cc6297cf-0dbb-485c-aa7c-725e0592de12" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/backend/src/schemas/delete-accaunt.schema.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/schemas/password.schema.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/backend/prisma/schema.prisma" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/app.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/app.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/shared/handler/error-handler.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/shared/handler/error-handler.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="311" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1648646582855027E-109" />
+      <entry key="MS500" value="1.634013328144242E-22" />
+      <entry key="S2" value="3.692670840595033E-6" />
+      <entry key="S5" value="0.008458820562515219" />
+      <entry key="S10" value="0.1407009551408671" />
+      <entry key="S30" value="1.633868915556686" />
+      <entry key="S60" value="3.7946447495965234" />
+      <entry key="M2" value="6.136747757729608" />
+      <entry key="M5" value="9.372434137575762" />
+      <entry key="M10" value="12.143240387117222" />
+      <entry key="M15" value="13.605869963634534" />
+      <entry key="M30" value="15.53175648376042" />
+      <entry key="H1" value="17.971223333785566" />
+      <entry key="H2" value="26.755218144321304" />
+      <entry key="H4" value="45.33804787820086" />
+      <entry key="D1" value="172.02983884343422" />
+      <entry key="W1" value="366.7540789012074" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000092908408" />
+      <entry key="S5" value="1.0006443930100235" />
+      <entry key="S10" value="1.0324607667186199" />
+      <entry key="S30" value="1.6025189371374582" />
+      <entry key="S60" value="2.328456242951474" />
+      <entry key="M2" value="3.0529596587453662" />
+      <entry key="M5" value="4.5975926598117045" />
+      <entry key="M10" value="6.473982698366723" />
+      <entry key="M15" value="7.557952412291386" />
+      <entry key="M30" value="9.027509778276597" />
+      <entry key="H1" value="10.371649993135224" />
+      <entry key="H2" value="13.810336339343406" />
+      <entry key="H4" value="21.032611213998987" />
+      <entry key="D1" value="74.98347403048646" />
+      <entry key="W1" value="179.9921802870945" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.794863091117641E-17" />
+      <entry key="MS500" value="4.889586209527999E-4" />
+      <entry key="S2" value="0.14870465612393338" />
+      <entry key="S5" value="0.47388213634096404" />
+      <entry key="S10" value="0.8321297846055751" />
+      <entry key="S30" value="2.9875029024488446" />
+      <entry key="S60" value="5.913024680985099" />
+      <entry key="M2" value="9.041052386468337" />
+      <entry key="M5" value="13.884003257984556" />
+      <entry key="M10" value="18.561445250600926" />
+      <entry key="M15" value="21.12199483332804" />
+      <entry key="M30" value="24.535272551647605" />
+      <entry key="H1" value="28.329305664861625" />
+      <entry key="H2" value="40.55642963152177" />
+      <entry key="H4" value="66.36365179184374" />
+      <entry key="D1" value="247.00941731431956" />
+      <entry key="W1" value="546.7450421662679" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MjeQrxORojDjYi3piHyUEN0k1X" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;HTTP Request.test | #1.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;web-ide.project.structure&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\Development\\pet-projects\\TaskFlow-\\web\\node_modules\\typescript\\lib&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Development\pet-projects\TaskFlow-\backend\src\shared\handler" />
+      <recent name="D:\pet-projects\TaskFlow-\web" />
+      <recent name="D:\pet-projects\TaskFlow-\src\app\styles" />
+      <recent name="D:\pet-projects\TaskFlow-\src\app" />
+      <recent name="D:\pet-projects\TaskFlow-\src\shared" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cc6297cf-0dbb-485c-aa7c-725e0592de12" name="Changes" comment="" />
+      <created>1795868392600</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795868392600</updated>
+      <workItem from="1795868396730" duration="500000" />
+      <workItem from="1795876709206" duration="6415000" />
+      <workItem from="1795957929933" duration="1444000" />
+      <workItem from="1795979666837" duration="503000" />
+      <workItem from="1795980492022" duration="75000" />
+      <workItem from="1795980602329" duration="483000" />
+      <workItem from="1795981108283" duration="273000" />
+      <workItem from="1795981687086" duration="31478000" />
+      <workItem from="1796220841877" duration="9896000" />
+      <workItem from="1796736559784" duration="13032000" />
+      <workItem from="1797718190520" duration="362000" />
+      <workItem from="1797762552966" duration="19091000" />
+      <workItem from="1797946087305" duration="3338000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
